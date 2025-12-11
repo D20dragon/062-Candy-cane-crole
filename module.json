@@ -2,6 +2,8 @@
   "id": "062-candy-cane-crole",
   "title": "062 Candy Cane crole",
   "version": "1.0.0",
+  "manifest": "https://raw.githubusercontent.com/D20dragon/062-Candy-cane-crole/main/module.json",
+"download": "https://github.com/D20dragon/062-Candy-cane-crole/releases/download/1.0.0/062-candy-cane-crole.zip",
   "compatibility": {
     "minimum": "10",
     "verified": "13"
